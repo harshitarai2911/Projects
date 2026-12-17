@@ -1,0 +1,152 @@
+-- ============================================================================
+-- File: dax_measures.txt
+-- Project: FINTRACK - Personal Finance Management System
+-- Description: Synchronized DAX measures aligned with Oracle FINTRACK views
+--              (VW_POWERBI_TRANSACTIONS, VW_BUDGET_MONITORING,
+--              VW_CATEGORY_BUDGET_MONITORING) and powerbi/dashboard_data.csv.
+-- ============================================================================
+
+-- ============================================================================
+-- A. MEASURES FOR CSV IMPORT (`dashboard_data` table from powerbi/dashboard_data.csv)
+-- ============================================================================
+
+Total Income =
+CALCULATE(
+    SUM(dashboard_data[amount]),
+    dashboard_data[transaction_type] = "INCOME"
+)
+
+Total Gross Expenses =
+CALCULATE(
+    SUM(dashboard_data[amount]),
+    dashboard_data[transaction_type] = "EXPENSE"
+)
+
+Total Refunds =
+CALCULATE(
+    SUM(dashboard_data[amount]),
+    dashboard_data[transaction_type] = "REFUND"
+)
+
+Net Expenses =
+SUM(dashboard_data[net_expense_impact])
+
+Available Balance =
+[Total Income] - [Net Expenses]
+
+Savings Rate % =
+DIVIDE([Available Balance], [Total Income], 0)
+
+Total Transactions =
+COUNTROWS(dashboard_data)
+
+Average Daily Spending =
+VAR DaysInSelectedMonth =
+    DAY(EOMONTH(MAX(dashboard_data[transaction_date]), 0))
+RETURN
+    DIVIDE([Net Expenses], DaysInSelectedMonth, 0)
+
+Highest Individual Expense =
+CALCULATE(
+    MAX(dashboard_data[amount]),
+    dashboard_data[transaction_type] = "EXPENSE"
+)
+
+Lowest Individual Expense =
+CALCULATE(
+    MIN(dashboard_data[amount]),
+    dashboard_data[transaction_type] = "EXPENSE"
+)
+
+Highest Spending Category =
+VAR CategorySummary =
+    FILTER(
+        SUMMARIZE(
+            ALLSELECTED(dashboard_data[category]),
+            dashboard_data[category],
+            "NetSpend", [Net Expenses]
+        ),
+        dashboard_data[category] <> "Income"
+            && dashboard_data[category] <> "Salary"
+    )
+VAR TopCategory =
+    TOPN(1, CategorySummary, [NetSpend], DESC)
+RETURN
+    COALESCE(MAXX(TopCategory, dashboard_data[category]), "N/A")
+
+Category Spend Share % =
+VAR CategorySpend = [Net Expenses]
+VAR AllCategorySpend =
+    CALCULATE(
+        [Net Expenses],
+        ALLSELECTED(dashboard_data[category]),
+        dashboard_data[transaction_type] IN {"EXPENSE", "REFUND"}
+    )
+RETURN
+    DIVIDE(CategorySpend, AllCategorySpend, 0)
+
+Refund Deduction Ratio % =
+DIVIDE([Total Refunds], [Total Gross Expenses], 0)
+
+
+-- ============================================================================
+-- B. BUDGET MEASURES LINKED TO ORACLE VIEWS (`VW_BUDGET_MONITORING` &
+--    `VW_CATEGORY_BUDGET_MONITORING`, joined on `year_month` / `CATEGORY_NAME`)
+-- ============================================================================
+
+Allocated Monthly Budget =
+COALESCE(SUM(VW_BUDGET_MONITORING[TOTAL_BUDGET]), 0)
+
+Remaining Monthly Budget =
+[Allocated Monthly Budget] - [Net Expenses]
+
+Budget Utilisation % =
+DIVIDE([Net Expenses], [Allocated Monthly Budget], 0)
+
+Budget Breach Status =
+VAR Alloc = [Allocated Monthly Budget]
+VAR Spend = [Net Expenses]
+VAR Util = [Budget Utilisation %]
+RETURN
+    SWITCH(
+        TRUE(),
+        Alloc <= 0, "NO BUDGET SET",
+        Spend > Alloc, "EXCEEDED",
+        ABS(Spend - Alloc) < 0.01, "AT BUDGET",
+        Util >= 0.85, "APPROACHING",
+        "WITHIN BUDGET"
+    )
+
+Budget Status Color =
+SWITCH(
+    [Budget Breach Status],
+    "EXCEEDED", "#DC2626",
+    "AT BUDGET", "#0369A1",
+    "APPROACHING", "#D97706",
+    "WITHIN BUDGET", "#0D9488",
+    "#64748B"
+)
+
+Category Allocated Budget =
+COALESCE(SUM(VW_CATEGORY_BUDGET_MONITORING[CATEGORY_BUDGET]), 0)
+
+Category Remaining Budget =
+[Category Allocated Budget] - [Net Expenses]
+
+Category Budget Utilisation % =
+DIVIDE([Net Expenses], [Category Allocated Budget], 0)
+
+Category Breach Flag =
+IF([Net Expenses] > [Category Allocated Budget] && [Category Allocated Budget] > 0, 1, 0)
+
+
+-- ============================================================================
+-- C. ORACLE DIRECTQUERY EQUIVALENT MEASURES (When importing `VW_POWERBI_TRANSACTIONS`)
+-- ============================================================================
+-- If connecting directly to Oracle view FINTRACK.VW_POWERBI_TRANSACTIONS, replace:
+--   dashboard_data[amount]              -> VW_POWERBI_TRANSACTIONS[AMOUNT]
+--   dashboard_data[transaction_type]    -> VW_POWERBI_TRANSACTIONS[TRANSACTION_TYPE]
+--   dashboard_data[net_expense_impact]  -> VW_POWERBI_TRANSACTIONS[NET_EXPENSE_IMPACT]
+--   dashboard_data[category]            -> VW_POWERBI_TRANSACTIONS[CATEGORY_NAME]
+--   dashboard_data[year_month]          -> VW_POWERBI_TRANSACTIONS[TRANSACTION_MONTH]
+--   dashboard_data[transaction_date]    -> VW_POWERBI_TRANSACTIONS[TRANSACTION_DATE]

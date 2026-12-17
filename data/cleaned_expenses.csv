@@ -1,0 +1,65 @@
+transaction_id,user_id,transaction_date,year_month,year,month,month_name,day,week_of_year,description,category,transaction_type,payment_method,amount,net_expense_impact,income_amount,refund_amount,is_uncategorised,is_missing_description
+TXN-0001,1,2026-01-01,2026-01,2026,1,Jan 2026,1,1,Internship Stipend,Income,INCOME,Net Banking,15000.0,0.0,15000.0,0.0,False,False
+TXN-0002,1,2026-01-02,2026-01,2026,1,Jan 2026,2,1,Hostel PG Rent,Rent,EXPENSE,Net Banking,8000.0,8000.0,0.0,0.0,False,False
+TXN-0003,1,2026-01-03,2026-01,2026,1,Jan 2026,3,1,Parental Allowance,Income,INCOME,Net Banking,20000.0,0.0,20000.0,0.0,False,False
+TXN-0004,1,2026-01-04,2026-01,2026,1,Jan 2026,4,1,BigBasket Monthly Groceries,Groceries,EXPENSE,UPI,1450.0,1450.0,0.0,0.0,False,False
+TXN-0005,1,2026-01-05,2026-01,2026,1,Jan 2026,5,2,Swiggy Dinner Order,Food,EXPENSE,UPI,650.0,650.0,0.0,0.0,False,False
+TXN-0006,1,2026-01-07,2026-01,2026,1,Jan 2026,7,2,Uber Cab to Station,Travel,EXPENSE,UPI,320.0,320.0,0.0,0.0,False,False
+TXN-0007,1,2026-01-08,2026-01,2026,1,Jan 2026,8,2,College Semester Lab Manual & Books,Education,EXPENSE,Debit Card,1800.0,1800.0,0.0,0.0,False,False
+TXN-0008,1,2026-01-10,2026-01,2026,1,Jan 2026,10,2,Electricity Bill Payment,Bills,EXPENSE,UPI,1120.0,1120.0,0.0,0.0,False,False
+TXN-0009,1,2026-01-12,2026-01,2026,1,Jan 2026,12,3,Zomato Lunch,Food,EXPENSE,UPI,420.0,420.0,0.0,0.0,False,False
+TXN-0010,1,2026-01-14,2026-01,2026,1,Jan 2026,14,3,Amazon Wireless Mouse & Keyboard,Shopping,EXPENSE,Credit Card,2499.0,2499.0,0.0,0.0,False,False
+TXN-0011,1,2026-01-15,2026-01,2026,1,Jan 2026,15,3,Swiggy Order Refund,Food,REFUND,UPI,150.0,-150.0,0.0,150.0,False,False
+TXN-0012,1,2026-01-16,2026-01,2026,1,Jan 2026,16,3,Apollo Pharmacy Medicines,Healthcare,EXPENSE,Debit Card,750.0,750.0,0.0,0.0,False,False
+TXN-0013,1,2026-01-18,2026-01,2026,1,Jan 2026,18,3,Netflix Monthly Plan,Entertainment,EXPENSE,Credit Card,649.0,649.0,0.0,0.0,False,False
+TXN-0014,1,2026-01-19,2026-01,2026,1,Jan 2026,19,4,Metro Smart Card Topup,Travel,EXPENSE,UPI,450.0,450.0,0.0,0.0,False,False
+TXN-0015,1,2026-01-20,2026-01,2026,1,Jan 2026,20,4,Blinkit Milk & Vegetables,Groceries,EXPENSE,UPI,680.0,680.0,0.0,0.0,False,False
+TXN-0016,1,2026-01-22,2026-01,2026,1,Jan 2026,22,4,Udemy Python SQL Course,Education,EXPENSE,Credit Card,599.0,599.0,0.0,0.0,False,False
+TXN-0017,1,2026-01-24,2026-01,2026,1,Jan 2026,24,4,Flipkart Backpack,Shopping,EXPENSE,Debit Card,1299.0,1299.0,0.0,0.0,False,False
+TXN-0018,1,2026-01-25,2026-01,2026,1,Jan 2026,25,4,Jio Fiber Broadband Recharge,Bills,EXPENSE,UPI,499.0,499.0,0.0,0.0,False,False
+TXN-0019,1,2026-01-26,2026-01,2026,1,Jan 2026,26,5,College Canteen Mess,Food,EXPENSE,Cash,380.0,380.0,0.0,0.0,False,False
+TXN-0020,1,2026-01-27,2026-01,2026,1,Jan 2026,27,5,BookMyShow Movie Tickets,Education,EXPENSE,Wallet,420.0,420.0,0.0,0.0,False,False
+TXN-0021,1,2026-01-28,2026-01,2026,1,Jan 2026,28,5,Birthday Gift for Friend,Others,EXPENSE,Cash,350.0,350.0,0.0,0.0,False,False
+TXN-0022,1,2026-01-29,2026-01,2026,1,Jan 2026,29,5,Local Vendor QR Payment,Uncategorised,EXPENSE,UPI,465.0,465.0,0.0,0.0,True,False
+TXN-0023,1,2026-01-30,2026-01,2026,1,Jan 2026,30,5,Missing Description,Uncategorised,EXPENSE,UPI,550.0,550.0,0.0,0.0,True,True
+TXN-0024,1,2026-02-01,2026-02,2026,2,Feb 2026,1,5,Hostel PG Rent,Rent,EXPENSE,Net Banking,8000.0,8000.0,0.0,0.0,False,False
+TXN-0025,1,2026-02-01,2026-02,2026,2,Feb 2026,1,5,Internship Stipend,Income,INCOME,Net Banking,15000.0,0.0,15000.0,0.0,False,False
+TXN-0026,1,2026-02-03,2026-02,2026,2,Feb 2026,3,6,DMart Supermarket Groceries,Groceries,EXPENSE,Debit Card,1350.0,1350.0,0.0,0.0,False,False
+TXN-0027,1,2026-02-04,2026-02,2026,2,Feb 2026,4,6,Zomato Biryani,Food,EXPENSE,UPI,540.0,540.0,0.0,0.0,False,False
+TXN-0028,1,2026-02-06,2026-02,2026,2,Feb 2026,6,6,Uber Airport Ride,Travel,EXPENSE,UPI,480.0,480.0,0.0,0.0,False,False
+TXN-0029,1,2026-02-08,2026-02,2026,2,Feb 2026,8,6,Flipkart Headphones,Shopping,EXPENSE,Credit Card,2999.0,2999.0,0.0,0.0,False,False
+TXN-0030,1,2026-02-10,2026-02,2026,2,Feb 2026,10,7,Electricity & Water Utility Bill,Bills,EXPENSE,Net Banking,1050.0,1050.0,0.0,0.0,False,False
+TXN-0031,1,2026-02-12,2026-02,2026,2,Feb 2026,12,7,College Workshop Registration,Education,EXPENSE,UPI,1500.0,1500.0,0.0,0.0,False,False
+TXN-0032,1,2026-02-14,2026-02,2026,2,Feb 2026,14,7,Restaurant Team Dinner,Food,EXPENSE,Credit Card,860.0,860.0,0.0,0.0,False,False
+TXN-0033,1,2026-02-15,2026-02,2026,2,Feb 2026,15,7,Flipkart Order Refund,Shopping,REFUND,Credit Card,999.0,-999.0,0.0,999.0,False,False
+TXN-0034,1,2026-02-16,2026-02,2026,2,Feb 2026,16,8,Freelance Dashboard Project,Income,INCOME,Net Banking,8500.0,0.0,8500.0,0.0,False,False
+TXN-0035,1,2026-02-17,2026-02,2026,2,Feb 2026,17,8,Dental Clinic Checkup,Healthcare,EXPENSE,Debit Card,900.0,900.0,0.0,0.0,False,False
+TXN-0036,1,2026-02-19,2026-02,2026,2,Feb 2026,19,8,Zepto Fruits & Dairy,Groceries,EXPENSE,UPI,550.0,550.0,0.0,0.0,False,False
+TXN-0037,1,2026-02-20,2026-02,2026,2,Feb 2026,20,8,Bus Pass Monthly,Travel,EXPENSE,Cash,620.0,620.0,0.0,0.0,False,False
+TXN-0038,1,2026-02-21,2026-02,2026,2,Feb 2026,21,8,Airtel Postpaid Recharge,Bills,EXPENSE,UPI,599.0,599.0,0.0,0.0,False,False
+TXN-0039,1,2026-02-23,2026-02,2026,2,Feb 2026,23,9,Engineering Books Purchase,Education,EXPENSE,Debit Card,650.0,650.0,0.0,0.0,False,False
+TXN-0040,1,2026-02-24,2026-02,2026,2,Feb 2026,24,9,Spotify & Prime Video,Entertainment,EXPENSE,UPI,499.0,499.0,0.0,0.0,False,False
+TXN-0041,1,2026-02-25,2026-02,2026,2,Feb 2026,25,9,Starbucks Coffee,Food,EXPENSE,Wallet,450.0,450.0,0.0,0.0,False,False
+TXN-0042,1,2026-02-27,2026-02,2026,2,Feb 2026,27,9,Laundry & Salon Services,Others,EXPENSE,Cash,600.0,600.0,0.0,0.0,False,False
+TXN-0043,1,2026-02-28,2026-02,2026,2,Feb 2026,28,9,Campus Stall Token #42,Uncategorised,EXPENSE,UPI,1352.0,1352.0,0.0,0.0,True,False
+TXN-0044,1,2026-03-01,2026-03,2026,3,Mar 2026,1,9,Hostel PG Rent,Rent,EXPENSE,Net Banking,8000.0,8000.0,0.0,0.0,False,False
+TXN-0045,1,2026-03-01,2026-03,2026,3,Mar 2026,1,9,Internship Stipend,Income,INCOME,Net Banking,15000.0,0.0,15000.0,0.0,False,False
+TXN-0046,1,2026-03-03,2026-03,2026,3,Mar 2026,3,10,BigBasket Bulk Groceries,Groceries,EXPENSE,UPI,1850.0,1850.0,0.0,0.0,False,False
+TXN-0047,1,2026-03-05,2026-03,2026,3,Mar 2026,5,10,Swiggy Weekend Order,Food,EXPENSE,UPI,950.0,950.0,0.0,0.0,False,False
+TXN-0048,1,2026-03-06,2026-03,2026,3,Mar 2026,6,10,IRCTC Train Ticket,Travel,EXPENSE,Net Banking,1250.0,1250.0,0.0,0.0,False,False
+TXN-0049,1,2026-03-08,2026-03,2026,3,Mar 2026,8,10,Amazon Monitor Stand & SSD,Shopping,EXPENSE,Credit Card,4200.0,4200.0,0.0,0.0,False,False
+TXN-0050,1,2026-03-10,2026-03,2026,3,Mar 2026,10,11,Coursera Data Analytics Certification,Education,EXPENSE,Credit Card,2400.0,2400.0,0.0,0.0,False,False
+TXN-0051,1,2026-03-11,2026-03,2026,3,Mar 2026,11,11,Uber Commute,Travel,EXPENSE,UPI,580.0,580.0,0.0,0.0,False,False
+TXN-0052,1,2026-03-12,2026-03,2026,3,Mar 2026,12,11,Electricity Bill,Bills,EXPENSE,UPI,1380.0,1380.0,0.0,0.0,False,False
+TXN-0053,1,2026-03-14,2026-03,2026,3,Mar 2026,14,11,IRCTC Ticket Cancellation Refund,Travel,REFUND,Net Banking,350.0,-350.0,0.0,350.0,False,False
+TXN-0054,1,2026-03-15,2026-03,2026,3,Mar 2026,15,11,University Merit Scholarship,Income,INCOME,Net Banking,12000.0,0.0,12000.0,0.0,False,False
+TXN-0055,1,2026-03-16,2026-03,2026,3,Mar 2026,16,12,Myntra Formal Apparel,Shopping,EXPENSE,Debit Card,1890.0,1890.0,0.0,0.0,False,False
+TXN-0056,1,2026-03-18,2026-03,2026,3,Mar 2026,18,12,Apollo Diagnostic Lab Test,Healthcare,EXPENSE,Debit Card,1150.0,1150.0,0.0,0.0,False,False
+TXN-0057,1,2026-03-20,2026-03,2026,3,Mar 2026,20,12,Restaurant Farewell Dinner,Food,EXPENSE,Credit Card,1420.0,1420.0,0.0,0.0,False,False
+TXN-0058,1,2026-03-21,2026-03,2026,3,Mar 2026,21,12,Blinkit Daily Essentials,Groceries,EXPENSE,UPI,720.0,720.0,0.0,0.0,False,False
+TXN-0059,1,2026-03-23,2026-03,2026,3,Mar 2026,23,13,PVR Cinema IMAX Movie,Entertainment,EXPENSE,Wallet,750.0,750.0,0.0,0.0,False,False
+TXN-0060,1,2026-03-25,2026-03,2026,3,Mar 2026,25,13,Jio Broadband & Mobile Recharge,Bills,EXPENSE,UPI,799.0,799.0,0.0,0.0,False,False
+TXN-0061,1,2026-03-27,2026-03,2026,3,Mar 2026,27,13,College Project Printing & Binding,Education,EXPENSE,Cash,850.0,850.0,0.0,0.0,False,False
+TXN-0062,1,2026-03-28,2026-03,2026,3,Mar 2026,28,13,Zomato Snacks,Food,EXPENSE,UPI,680.0,680.0,0.0,0.0,False,False
+TXN-0063,1,2026-03-29,2026-03,2026,3,Mar 2026,29,13,Courier & Misc Charges,Others,EXPENSE,Cash,450.0,450.0,0.0,0.0,False,False
+TXN-0064,1,2026-03-31,2026-03,2026,3,Mar 2026,31,14,Missing Description,Uncategorised,EXPENSE,UPI,680.0,680.0,0.0,0.0,True,True

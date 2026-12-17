@@ -1,0 +1,45 @@
+{
+  "monthly_budgets": {
+    "2026-01": 30000.0,
+    "2026-02": 22000.0,
+    "2026-03": 25000.0
+  },
+  "category_budgets": {
+    "2026-01": {
+      "Food": 4500.0,
+      "Groceries": 3500.0,
+      "Travel": 2500.0,
+      "Shopping": 4000.0,
+      "Education": 3000.0,
+      "Healthcare": 1500.0,
+      "Entertainment": 1500.0,
+      "Bills": 2500.0,
+      "Rent": 8000.0,
+      "Others": 1000.0
+    },
+    "2026-02": {
+      "Food": 4000.0,
+      "Groceries": 2500.0,
+      "Travel": 2000.0,
+      "Shopping": 2500.0,
+      "Education": 2000.0,
+      "Healthcare": 1000.0,
+      "Entertainment": 1000.0,
+      "Bills": 2000.0,
+      "Rent": 8000.0,
+      "Others": 1000.0
+    },
+    "2026-03": {
+      "Food": 4000.0,
+      "Groceries": 3000.0,
+      "Travel": 2500.0,
+      "Shopping": 3500.0,
+      "Education": 2500.0,
+      "Healthcare": 1500.0,
+      "Entertainment": 1500.0,
+      "Bills": 2200.0,
+      "Rent": 8000.0,
+      "Others": 1000.0
+    }
+  }
+}

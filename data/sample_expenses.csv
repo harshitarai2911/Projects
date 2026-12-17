@@ -1,0 +1,70 @@
+transaction_date,description,amount,transaction_type,payment_method
+2026-01-01,Internship Stipend,15000.00,INCOME,Net Banking
+2026-01-02,Hostel PG Rent,8000.00,EXPENSE,Net Banking
+2026-01-03,Parental Allowance,20000.00,INCOME,Net Banking
+04/01/2026,BigBasket Monthly Groceries,1450.00,EXPENSE,UPI
+2026-01-05,Swiggy Dinner Order,650.00,EXPENSE,UPI
+07-01-2026,Uber Cab to Station,320.00,EXPENSE,UPI
+2026-01-08,College Semester Lab Manual & Books,1800.00,EXPENSE,Debit Card
+2026-01-10,Electricity Bill Payment,1120.00,EXPENSE,UPI
+2026-01-12,Zomato Lunch,420.00,EXPENSE,UPI
+2026-01-12,Zomato Lunch,420.00,EXPENSE,UPI
+2026-01-14,Amazon Wireless Mouse & Keyboard,2499.00,EXPENSE,Credit Card
+2026-01-15,Swiggy Order Refund,150.00,REFUND,UPI
+2026-01-16,Apollo Pharmacy Medicines,750.00,EXPENSE,Debit Card
+2026-01-18,Netflix Monthly Plan,649.00,EXPENSE,Credit Card
+2026-01-19,Metro Smart Card Topup,450.00,EXPENSE,UPI
+2026-01-20,Blinkit Milk & Vegetables,680.00,EXPENSE,UPI
+2026-01-22,Udemy Python SQL Course,599.00,EXPENSE,Credit Card
+2026-01-24,Flipkart Backpack,1299.00,EXPENSE,Debit Card
+2026-01-25,Jio Fiber Broadband Recharge,499.00,EXPENSE,UPI
+2026-01-26,College Canteen Mess,380.00,EXPENSE,Cash
+2026-01-27,BookMyShow Movie Tickets,420.00,EXPENSE,Wallet
+2026-01-28,Birthday Gift for Friend,350.00,EXPENSE,Cash
+2026-01-29,Local Vendor QR Payment,465.00,EXPENSE,UPI
+2026-01-30,,550.00,EXPENSE,UPI
+2026-01-31,Corrupt Negative Entry,-250.00,EXPENSE,Cash
+31/01/2026,Invalid Amount Entry,INVALID_AMT,EXPENSE,UPI
+32/13/2026,Invalid Date Entry,500.00,EXPENSE,UPI
+2026-02-01,Internship Stipend,15000.00,INCOME,Net Banking
+2026-02-01,Hostel PG Rent,8000.00,EXPENSE,Net Banking
+03/02/2026,DMart Supermarket Groceries,1350.00,EXPENSE,Debit Card
+2026-02-04,Zomato Biryani,540.00,EXPENSE,UPI
+2026-02-06,Uber Airport Ride,480.00,EXPENSE,UPI
+2026-02-08,Flipkart Headphones,2999.00,EXPENSE,Credit Card
+2026-02-10,Electricity & Water Utility Bill,1050.00,EXPENSE,Net Banking
+2026-02-12,College Workshop Registration,1500.00,EXPENSE,UPI
+2026-02-14,Restaurant Team Dinner,860.00,EXPENSE,Credit Card
+2026-02-15,Flipkart Order Refund,999.00,REFUND,Credit Card
+2026-02-16,Freelance Dashboard Project,8500.00,INCOME,Net Banking
+2026-02-17,Dental Clinic Checkup,900.00,EXPENSE,Debit Card
+2026-02-19,Zepto Fruits & Dairy,550.00,EXPENSE,UPI
+2026-02-20,Bus Pass Monthly,620.00,EXPENSE,Cash
+2026-02-21,Airtel Postpaid Recharge,599.00,EXPENSE,UPI
+2026-02-23,Engineering Books Purchase,650.00,EXPENSE,Debit Card
+2026-02-24,Spotify & Prime Video,499.00,EXPENSE,UPI
+2026-02-25,Starbucks Coffee,450.00,EXPENSE,Wallet
+2026-02-27,Laundry & Salon Services,600.00,EXPENSE,Cash
+28/02/2026,Campus Stall Token #42,1352.00,EXPENSE,UPI
+2026-03-01,Internship Stipend,15000.00,INCOME,Net Banking
+2026-03-01,Hostel PG Rent,8000.00,EXPENSE,Net Banking
+2026-03-03,BigBasket Bulk Groceries,1850.00,EXPENSE,UPI
+2026-03-05,Swiggy Weekend Order,950.00,EXPENSE,UPI
+2026-03-06,IRCTC Train Ticket,1250.00,EXPENSE,Net Banking
+2026-03-08,Amazon Monitor Stand & SSD,4200.00,EXPENSE,Credit Card
+2026-03-10,Coursera Data Analytics Certification,2400.00,EXPENSE,Credit Card
+2026-03-11,Uber Commute,580.00,EXPENSE,UPI
+2026-03-11,Uber Commute,580.00,EXPENSE,UPI
+2026-03-12,Electricity Bill,1380.00,EXPENSE,UPI
+2026-03-14,IRCTC Ticket Cancellation Refund,350.00,REFUND,Net Banking
+2026-03-15,University Merit Scholarship,12000.00,INCOME,Net Banking
+2026-03-16,Myntra Formal Apparel,1890.00,EXPENSE,Debit Card
+2026-03-18,Apollo Diagnostic Lab Test,1150.00,EXPENSE,Debit Card
+2026-03-20,Restaurant Farewell Dinner,1420.00,EXPENSE,Credit Card
+2026-03-21,Blinkit Daily Essentials,720.00,EXPENSE,UPI
+2026-03-23,PVR Cinema IMAX Movie,750.00,EXPENSE,Wallet
+2026-03-25,Jio Broadband & Mobile Recharge,799.00,EXPENSE,UPI
+2026-03-27,College Project Printing & Binding,850.00,EXPENSE,Cash
+2026-03-28,Zomato Snacks,680.00,EXPENSE,UPI
+2026-03-29,Courier & Misc Charges,450.00,EXPENSE,Cash
+31-03-2026,,680.00,EXPENSE,UPI
